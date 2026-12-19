@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ezoic Phaser Game SDK example</title>
+    <style>
+      body { margin: 24px auto; max-width: 760px; padding: 0 16px; background: #111827; color: #f3f4f6; font: 16px system-ui; }
+      button { font: inherit; padding: 12px; cursor: pointer; }
+      #game canvas { max-width: 100%; height: auto; }
+      #status { white-space: pre-wrap; overflow-wrap: anywhere; min-height: 80px; }
+      a { color: #93c5fd; }
+    </style>
+  </head>
+  <body>
+    <h1>Catch five stars</h1>
+    <p>Move with the arrow keys, or move your pointer. Catch five stars per round.
+       Ads run between rounds. Rewarded ads add ten coins on confirmed success.</p>
+    <p><a href="?mode=test">Test mode</a> · <a href="?mode=live">Live mode</a></p>
+    <div id="game"></div>
+    <p id="score"></p>
+    <button id="reward" disabled>Watch ad for +10 coins</button>
+    <pre id="status" role="status" aria-live="polite">Starting…</pre>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
